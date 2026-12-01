@@ -55,11 +55,11 @@ And for those of you into reading, here are some of my papers and theses (in inc
 
 #### 👷‍ Check out what I'm currently working on
 
-- [Mean-Stream/meanstream](https://github.com/Mean-Stream/meanstream) (1 day ago) - Extensions for the MEAN stack (MongoDB, (Express), Angular, Node/NestJS), especially code sharing and integration.
-- [ds-ukassel/cdns](https://github.com/ds-ukassel/cdns) (3 days ago) - Mapping of CDNs to ip adress ranges, ASNs and other identifiers
+- [ds-ukassel/imc-26-hackathon](https://github.com/ds-ukassel/imc-26-hackathon) (1 day ago) - Code for IMC 2026 Hackathon topic: Yandex Bots
+- [Mean-Stream/meanstream](https://github.com/Mean-Stream/meanstream) (2 days ago) - Extensions for the MEAN stack (MongoDB, (Express), Angular, Node/NestJS), especially code sharing and integration.
+- [ds-ukassel/cdns](https://github.com/ds-ukassel/cdns) (4 days ago) - Mapping of CDNs to ip adress ranges, ASNs and other identifiers
 - [ds-ukassel/coffee-counter](https://github.com/ds-ukassel/coffee-counter) (2 weeks ago) - Coffee tracker for Distributed Systems Group
 - [ds-ukassel/.github](https://github.com/ds-ukassel/.github) (2 weeks ago) - 
-- [Morphclue/apollusia](https://github.com/Morphclue/apollusia) (1 month ago) - Calendar tool for coordinating meetings
 
 #### 🌱 My latest projects
 
@@ -71,7 +71,7 @@ And for those of you into reading, here are some of my papers and theses (in inc
 
 #### 🗜 Latest releases I've contributed to
 
-- [Mean-Stream/meanstream](https://github.com/Mean-Stream/meanstream) ([nestx/v11.0.0](https://github.com/Mean-Stream/meanstream/releases/tag/nestx/v11.0.0), 2 days ago) - Extensions for the MEAN stack (MongoDB, (Express), Angular, Node/NestJS), especially code sharing and integration.
+- [Mean-Stream/meanstream](https://github.com/Mean-Stream/meanstream) ([nestx/v11.0.0](https://github.com/Mean-Stream/meanstream/releases/tag/nestx/v11.0.0), 3 days ago) - Extensions for the MEAN stack (MongoDB, (Express), Angular, Node/NestJS), especially code sharing and integration.
 - [fujaba/fulib.org](https://github.com/fujaba/fulib.org) ([v2.0.2](https://github.com/fujaba/fulib.org/releases/tag/v2.0.2), 2 months ago) - The fulib web app: fulibScenarios, fulibWorkflows, Docs, Projects and Assignments in one app.
 - [hostwithquantum/setup-mc](https://github.com/hostwithquantum/setup-mc) ([v1.2.0](https://github.com/hostwithquantum/setup-mc/releases/tag/v1.2.0), 2 months ago) - A github action to download minio client (mc) in your workflows.
 - [Morphclue/apollusia](https://github.com/Morphclue/apollusia) ([v1.0.0](https://github.com/Morphclue/apollusia/releases/tag/v1.0.0), 5 months ago) - Calendar tool for coordinating meetings
