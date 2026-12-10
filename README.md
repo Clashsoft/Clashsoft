@@ -55,11 +55,11 @@ And for those of you into reading, here are some of my papers and theses (in inc
 
 #### 👷‍ Check out what I'm currently working on
 
-- [ds-ukassel/cdns](https://github.com/ds-ukassel/cdns) (2 days ago) - Mapping of CDNs to ip adress ranges, ASNs and other identifiers
+- [Clashsoft-Mods/Clashsoft-Lib](https://github.com/Clashsoft-Mods/Clashsoft-Lib) (today) - Clashsoft Library for Minecraft
+- [Clashsoft-Mods/More-Potions-Mod](https://github.com/Clashsoft-Mods/More-Potions-Mod) (today) - More Potions Mod is a Minecraft Mod that adds many new potions and potion machines to the game.
+- [Clashsoft-Mods/Brewing-API](https://github.com/Clashsoft-Mods/Brewing-API) (today) - Brewing API allows modders to add an infinite amount of custom potions and potion effects.
+- [ds-ukassel/cdns](https://github.com/ds-ukassel/cdns) (3 days ago) - Mapping of CDNs to ip adress ranges, ASNs and other identifiers
 - [ds-ukassel/coffee-counter](https://github.com/ds-ukassel/coffee-counter) (1 week ago) - Coffee tracker for Distributed Systems Group
-- [ds-ukassel/imc-26-hackathon](https://github.com/ds-ukassel/imc-26-hackathon) (1 week ago) - Code for IMC 2026 Hackathon topic: Yandex Bots
-- [Mean-Stream/meanstream](https://github.com/Mean-Stream/meanstream) (1 week ago) - Extensions for the MEAN stack (MongoDB, (Express), Angular, Node/NestJS), especially code sharing and integration.
-- [ds-ukassel/.github](https://github.com/ds-ukassel/.github) (3 weeks ago) - 
 
 #### 🌱 My latest projects
 
