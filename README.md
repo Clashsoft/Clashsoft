@@ -55,10 +55,10 @@ And for those of you into reading, here are some of my papers and theses (in inc
 
 #### 👷‍ Check out what I'm currently working on
 
-- [Clashsoft-Mods/Clashsoft-Lib](https://github.com/Clashsoft-Mods/Clashsoft-Lib) (1 day ago) - Clashsoft Library for Minecraft
-- [Clashsoft-Mods/More-Potions-Mod](https://github.com/Clashsoft-Mods/More-Potions-Mod) (1 day ago) - More Potions Mod is a Minecraft Mod that adds many new potions and potion machines to the game.
-- [Clashsoft-Mods/Brewing-API](https://github.com/Clashsoft-Mods/Brewing-API) (1 day ago) - Brewing API allows modders to add an infinite amount of custom potions and potion effects.
-- [ds-ukassel/cdns](https://github.com/ds-ukassel/cdns) (4 days ago) - Mapping of CDNs to ip adress ranges, ASNs and other identifiers
+- [Clashsoft-Mods/Clashsoft-Lib](https://github.com/Clashsoft-Mods/Clashsoft-Lib) (2 days ago) - Clashsoft Library for Minecraft
+- [Clashsoft-Mods/More-Potions-Mod](https://github.com/Clashsoft-Mods/More-Potions-Mod) (2 days ago) - More Potions Mod is a Minecraft Mod that adds many new potions and potion machines to the game.
+- [Clashsoft-Mods/Brewing-API](https://github.com/Clashsoft-Mods/Brewing-API) (2 days ago) - Brewing API allows modders to add an infinite amount of custom potions and potion effects.
+- [ds-ukassel/cdns](https://github.com/ds-ukassel/cdns) (5 days ago) - Mapping of CDNs to ip adress ranges, ASNs and other identifiers
 - [ds-ukassel/coffee-counter](https://github.com/ds-ukassel/coffee-counter) (1 week ago) - Coffee tracker for Distributed Systems Group
 
 #### 🌱 My latest projects
@@ -71,9 +71,9 @@ And for those of you into reading, here are some of my papers and theses (in inc
 
 #### 🗜 Latest releases I've contributed to
 
-- [Mean-Stream/meanstream](https://github.com/Mean-Stream/meanstream) ([nestx/v11.0.0](https://github.com/Mean-Stream/meanstream/releases/tag/nestx/v11.0.0), 1 week ago) - Extensions for the MEAN stack (MongoDB, (Express), Angular, Node/NestJS), especially code sharing and integration.
+- [Mean-Stream/meanstream](https://github.com/Mean-Stream/meanstream) ([nestx/v11.0.0](https://github.com/Mean-Stream/meanstream/releases/tag/nestx/v11.0.0), 2 weeks ago) - Extensions for the MEAN stack (MongoDB, (Express), Angular, Node/NestJS), especially code sharing and integration.
 - [fujaba/fulib.org](https://github.com/fujaba/fulib.org) ([v2.0.2](https://github.com/fujaba/fulib.org/releases/tag/v2.0.2), 2 months ago) - The fulib web app: fulibScenarios, fulibWorkflows, Docs, Projects and Assignments in one app.
-- [hostwithquantum/setup-mc](https://github.com/hostwithquantum/setup-mc) ([v1.2.0](https://github.com/hostwithquantum/setup-mc/releases/tag/v1.2.0), 2 months ago) - A github action to download minio client (mc) in your workflows.
+- [hostwithquantum/setup-mc](https://github.com/hostwithquantum/setup-mc) ([v1.2.0](https://github.com/hostwithquantum/setup-mc/releases/tag/v1.2.0), 3 months ago) - A github action to download minio client (mc) in your workflows.
 - [Morphclue/apollusia](https://github.com/Morphclue/apollusia) ([v1.0.0](https://github.com/Morphclue/apollusia/releases/tag/v1.0.0), 5 months ago) - Calendar tool for coordinating meetings
 - [sekassel-research/actions-rancher-update](https://github.com/sekassel-research/actions-rancher-update) ([v5.1.2](https://github.com/sekassel-research/actions-rancher-update/releases/tag/v5.1.2), 6 months ago) - A Github action to upgrade a service in Rancher 2.X.X or Rancher 1.6.X
 
