@@ -55,7 +55,7 @@ And for those of you into reading, here are some of my papers and theses (in inc
 
 #### 👷‍ Check out what I'm currently working on
 
-- [ds-ukassel/cdns](https://github.com/ds-ukassel/cdns) (1 day ago) - Mapping of CDNs to ip adress ranges, ASNs and other identifiers
+- [ds-ukassel/cdns](https://github.com/ds-ukassel/cdns) (2 days ago) - Mapping of CDNs to ip adress ranges, ASNs and other identifiers
 - [Clashsoft-Mods/Brewing-API](https://github.com/Clashsoft-Mods/Brewing-API) (1 week ago) - Brewing API allows modders to add an infinite amount of custom potions and potion effects.
 - [Clashsoft-Mods/Clashsoft-Lib](https://github.com/Clashsoft-Mods/Clashsoft-Lib) (1 week ago) - Clashsoft Library for Minecraft
 - [Clashsoft-Mods/More-Potions-Mod](https://github.com/Clashsoft-Mods/More-Potions-Mod) (1 week ago) - More Potions Mod is a Minecraft Mod that adds many new potions and potion machines to the game.
@@ -71,9 +71,9 @@ And for those of you into reading, here are some of my papers and theses (in inc
 
 #### 🗜 Latest releases I've contributed to
 
-- [ds-ukassel/cdns](https://github.com/ds-ukassel/cdns) ([v26.12.0](https://github.com/ds-ukassel/cdns/releases/tag/v26.12.0), 1 day ago) - Mapping of CDNs to ip adress ranges, ASNs and other identifiers
+- [ds-ukassel/cdns](https://github.com/ds-ukassel/cdns) ([v26.12.0](https://github.com/ds-ukassel/cdns/releases/tag/v26.12.0), 2 days ago) - Mapping of CDNs to ip adress ranges, ASNs and other identifiers
 - [Mean-Stream/meanstream](https://github.com/Mean-Stream/meanstream) ([nestx/v11.0.0](https://github.com/Mean-Stream/meanstream/releases/tag/nestx/v11.0.0), 3 weeks ago) - Extensions for the MEAN stack (MongoDB, (Express), Angular, Node/NestJS), especially code sharing and integration.
-- [fujaba/fulib.org](https://github.com/fujaba/fulib.org) ([v2.0.2](https://github.com/fujaba/fulib.org/releases/tag/v2.0.2), 2 months ago) - The fulib web app: fulibScenarios, fulibWorkflows, Docs, Projects and Assignments in one app.
+- [fujaba/fulib.org](https://github.com/fujaba/fulib.org) ([v2.0.2](https://github.com/fujaba/fulib.org/releases/tag/v2.0.2), 3 months ago) - The fulib web app: fulibScenarios, fulibWorkflows, Docs, Projects and Assignments in one app.
 - [hostwithquantum/setup-mc](https://github.com/hostwithquantum/setup-mc) ([v1.2.0](https://github.com/hostwithquantum/setup-mc/releases/tag/v1.2.0), 3 months ago) - A github action to download minio client (mc) in your workflows.
 - [Morphclue/apollusia](https://github.com/Morphclue/apollusia) ([v1.0.0](https://github.com/Morphclue/apollusia/releases/tag/v1.0.0), 6 months ago) - Calendar tool for coordinating meetings
 
