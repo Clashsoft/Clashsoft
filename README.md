@@ -57,9 +57,9 @@ And for those of you into reading, here are some of my papers and theses (in inc
 
 - [m-lab/open-measurement-hackathon](https://github.com/m-lab/open-measurement-hackathon) (1 week ago) - Open Measurement Hackathon
 - [ds-ukassel/cdns](https://github.com/ds-ukassel/cdns) (1 week ago) - Mapping of CDNs to ip adress ranges, ASNs and other identifiers
-- [Clashsoft-Mods/Brewing-API](https://github.com/Clashsoft-Mods/Brewing-API) (2 weeks ago) - Brewing API allows modders to add an infinite amount of custom potions and potion effects.
-- [Clashsoft-Mods/More-Potions-Mod](https://github.com/Clashsoft-Mods/More-Potions-Mod) (2 weeks ago) - More Potions Mod is a Minecraft Mod that adds many new potions and potion machines to the game.
-- [Clashsoft-Mods/Clashsoft-Lib](https://github.com/Clashsoft-Mods/Clashsoft-Lib) (2 weeks ago) - Clashsoft Library for Minecraft
+- [Clashsoft-Mods/Brewing-API](https://github.com/Clashsoft-Mods/Brewing-API) (3 weeks ago) - Brewing API allows modders to add an infinite amount of custom potions and potion effects.
+- [Clashsoft-Mods/More-Potions-Mod](https://github.com/Clashsoft-Mods/More-Potions-Mod) (3 weeks ago) - More Potions Mod is a Minecraft Mod that adds many new potions and potion machines to the game.
+- [Clashsoft-Mods/Clashsoft-Lib](https://github.com/Clashsoft-Mods/Clashsoft-Lib) (3 weeks ago) - Clashsoft Library for Minecraft
 
 #### 🌱 My latest projects
 
